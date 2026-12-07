@@ -1,0 +1,2 @@
+# Description
+I made lantern body with cutout to put bambu candle and also made chains for it. It can be printed in place and when the supports get taken off the chains are locked together. I got a bambu candle from a bambu kit so I wanted to do something with it and I thought the idea of a minecraft lantern being made into 3d print would be nice. <img width="746" height="970" alt="Screenshot 2026-10-18 142333" src="https://github.com/user-attachments/assets/76096a9f-f560-4d72-b9b1-1d90a73bc516" />
